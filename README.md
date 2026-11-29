@@ -26,11 +26,11 @@
 
 ## 📊 요약
 
-총 **371** 문제를 풀었습니다. (SQL 7문제는 아래 SQL 섹션에 따로 모았습니다.)
+총 **372** 문제를 풀었습니다. (SQL 7문제는 아래 SQL 섹션에 따로 모았습니다.)
 
 | 사이트 | 문제 수 | 난이도 분포 |
 | --- | --- | --- |
-| [백준](https://www.acmicpc.net) | 281 | Platinum 1 · Gold 197 · Silver 83 |
+| [백준](https://www.acmicpc.net) | 282 | Platinum 1 · Gold 197 · Silver 84 |
 | [프로그래머스](https://school.programmers.co.kr) | 84 | Lv. 3 20 · Lv. 2 33 · Lv. 1 23 · PCCP 8 |
 | [코드트리](https://www.codetree.ai) | 6 | Gold 6 |
 
@@ -46,7 +46,7 @@
 | 03 | [그리디](greedy) | 정렬한 뒤 매번 가장 좋은 것을 고르면 답이 됨 | 29 |
 | 04 | [DP](dynamic_programming) | 작은 문제의 답을 저장해서 큰 문제를 풂 (메모이제이션 DFS 포함) | 44 |
 | 05 | [투 포인터](two_pointer) | 두 인덱스를 움직이며 구간이나 쌍을 찾음 (슬라이딩 윈도우 포함) | 24 |
-| 06 | [구현](implementation) | 문제 조건을 그대로 코드로 옮김 (파싱, 조건 분기, 날짜 계산) | 56 |
+| 06 | [구현](implementation) | 문제 조건을 그대로 코드로 옮김 (파싱, 조건 분기, 날짜 계산) | 57 |
 | 07 | [그래프 탐색](graph_traversal) | BFS/DFS로 정점·격자·상태를 탐색 (가중치 없는 최단 거리 포함) | 21 |
 | 08 | [완전탐색](brute_force) | 가능한 경우를 반복문이나 분할로 전부 직접 확인 | 4 |
 | 09 | [시뮬레이션](simulation) | 규칙에 따라 시간이나 턴을 진행시키며 상태 변화를 따라감 | 35 |
@@ -65,6 +65,7 @@
 
 | 문제 | 사이트 | 난이도 | 유형 | 풀이 | 기록 | 날짜 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [배열 돌리기](https://acmicpc.net/problem/17276) | 백준 | Silver 1 | 구현 | [풀이](implementation/BOJ_S1_%EB%B0%B0%EC%97%B4%20%EB%8F%8C%EB%A6%AC%EA%B8%B0.md) | ✅ 1 | 2026-11-29 |
 | [명예의 전당 (1)](https://school.programmers.co.kr/learn/courses/30/lessons/138477) | 프로그래머스 | Lv. 1 | 자료구조 | [풀이](data_structure/PG_LV1_%EB%AA%85%EC%98%88%EC%9D%98%20%EC%A0%84%EB%8B%B9%20(1).md) | ✅ 1 | 2026-11-15 |
 | [크기가 작은 부분 문자열](https://school.programmers.co.kr/learn/courses/30/lessons/147355) | 프로그래머스 | Lv. 1 | 투 포인터 | [풀이](two_pointer/PG_LV1_%ED%81%AC%EA%B8%B0%EA%B0%80%20%EC%9E%91%EC%9D%80%20%EB%B6%80%EB%B6%84%20%EB%AC%B8%EC%9E%90%EC%97%B4.md) | ✅ 1 | 2026-11-08 |
 | [푸드 파이트 대회](https://school.programmers.co.kr/learn/courses/30/lessons/134240) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%ED%91%B8%EB%93%9C%20%ED%8C%8C%EC%9D%B4%ED%8A%B8%20%EB%8C%80%ED%9A%8C.md) | ✅ 1 | 2026-11-01 |
@@ -74,7 +75,6 @@
 | [기사단원의 무기](https://school.programmers.co.kr/learn/courses/30/lessons/136798) | 프로그래머스 | Lv. 1 | 수학 | [풀이](math/PG_LV1_%EA%B8%B0%EC%82%AC%EB%8B%A8%EC%9B%90%EC%9D%98%20%EB%AC%B4%EA%B8%B0.md) | ✅ 1 | 2026-10-04 |
 | [옹알이 (2)](https://school.programmers.co.kr/learn/courses/30/lessons/133499) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%EC%98%B9%EC%95%8C%EC%9D%B4%20(2).md) | ✅ 1 | 2026-09-20 |
 | 햄버거 만들기 | 프로그래머스 | Lv. 1 | 자료구조 | [풀이](data_structure/PG_LV1_%ED%96%84%EB%B2%84%EA%B1%B0%20%EB%A7%8C%EB%93%A4%EA%B8%B0.md) | ✅ 1 | 2026-09-12 |
-| [성격 유형 검사하기](https://school.programmers.co.kr/learn/courses/30/lessons/118666) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%EC%84%B1%EA%B2%A9%20%EC%9C%A0%ED%98%95%20%EA%B2%80%EC%82%AC%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-08-30 |
 
 ## 📚 전체 문제
 
@@ -274,7 +274,7 @@
 </details>
 
 <details>
-<summary><b>구현</b> (56)</summary>
+<summary><b>구현</b> (57)</summary>
 
 | 문제 | 사이트 | 난이도 | 풀이 | 기록 | 날짜 |
 | --- | --- | --- | --- | --- | --- |
@@ -294,6 +294,7 @@
 | [피자굽기](https://www.acmicpc.net/problem/1756) | 백준 | Gold 5 | [풀이](implementation/BOJ_G5_%ED%94%BC%EC%9E%90%EA%B5%BD%EA%B8%B0.md) | ✅ 1 | 2024-05-06 |
 | [AC](https://www.acmicpc.net/problem/5430) | 백준 | Gold 5 | [풀이](implementation/BOJ_G5_AC.md) | ✅ 1 | 2024-05-05 |
 | [단축키지정](https://www.acmicpc.net/problem/1283) | 백준 | Silver 1 | [풀이](implementation/BOJ_S1_%EB%8B%A8%EC%B6%95%ED%82%A4%EC%A7%80%EC%A0%95.md) | ✅ 1 | 2024-04-27 |
+| [배열 돌리기](https://acmicpc.net/problem/17276) | 백준 | Silver 1 | [풀이](implementation/BOJ_S1_%EB%B0%B0%EC%97%B4%20%EB%8F%8C%EB%A6%AC%EA%B8%B0.md) | ✅ 1 | 2026-11-29 |
 | [샤워실바닥깔기(Small)](https://www.acmicpc.net/problem/14600) | 백준 | Silver 1 | [풀이](implementation/BOJ_S1_%EC%83%A4%EC%9B%8C%EC%8B%A4%EB%B0%94%EB%8B%A5%EA%B9%94%EA%B8%B0(Small).md) | ✅ 1 | 2025-07-13 |
 | [유성](https://www.acmicpc.net/problem/10703) | 백준 | Silver 1 | [풀이](implementation/BOJ_S1_%EC%9C%A0%EC%84%B1.md) | ✅ 1 | 2025-06-22 |
 | [히오스프로게이머](https://www.acmicpc.net/problem/16564) | 백준 | Silver 1 | [풀이](implementation/BOJ_S1_%ED%9E%88%EC%98%A4%EC%8A%A4%ED%94%84%EB%A1%9C%EA%B2%8C%EC%9D%B4%EB%A8%B8.md) | ✅ 1 | 2025-08-17 |
