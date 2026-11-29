@@ -160,7 +160,7 @@ function problemCell(s) {
 
 function row(s, withCategory = false) {
   const cells = [problemCell(s), SITES[s.site].name, s.level.label];
-  if (withCategory) cells.push(CATEGORY_NAMES[s.category] ?? s.category);
+  if (withCategory) cells.push(s.category === SQL_DIR ? s.sqlType || "-" : CATEGORY_NAMES[s.category] ?? s.category);
   cells.push(`[풀이](${encodePath(s.rel)})`, record(s), s.date || "-");
   return `| ${cells.join(" | ")} |`;
 }
@@ -187,21 +187,38 @@ function build() {
   const lines = [];
   const push = (...l) => lines.push(...l);
 
+  // 사이트별 문제 수와 난이도 분포 표
+  const siteTable = (list) => {
+    push("| 사이트 | 문제 수 | 난이도 분포 |", "| --- | --- | --- |");
+    for (const [key, site] of Object.entries(SITES)) {
+      const bySite = list.filter((s) => s.site === key);
+      if (!bySite.length) continue;
+      const groups = new Map();
+      for (const s of [...bySite].sort((a, b) => b.level.rank - a.level.rank)) {
+        groups.set(s.level.group, (groups.get(s.level.group) ?? 0) + 1);
+      }
+      const dist = [...groups].map(([g, n]) => `${g} ${n}`).join(" · ");
+      push(`| [${site.name}](${site.url}) | ${bySite.length} | ${dist} |`);
+    }
+    push("");
+  };
+  const recentTable = (title, list) => {
+    const recent = list.filter((s) => s.date).sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "ko")).slice(0, 10);
+    if (!recent.length) return;
+    push(title, "", header(true));
+    for (const s of recent) push(row(s, true));
+    push("");
+  };
+  const detailsList = (name, list) => {
+    push(`<details>`, `<summary><b>${name}</b> (${list.length})</summary>`, "", header());
+    for (const s of [...list].sort(sortByLevel)) push(row(s));
+    push("", "</details>", "");
+  };
+
   // 요약
   push("## 📊 요약", "");
   push(`총 **${solutions.length}** 문제를 풀었습니다.${sql.length ? ` (SQL ${sql.length}문제는 아래 SQL 섹션에 따로 모았습니다.)` : ""}`, "");
-  push("| 사이트 | 문제 수 | 난이도 분포 |", "| --- | --- | --- |");
-  for (const [key, site] of Object.entries(SITES)) {
-    const list = solutions.filter((s) => s.site === key);
-    if (!list.length) continue;
-    const groups = new Map();
-    for (const s of [...list].sort((a, b) => b.level.rank - a.level.rank)) {
-      groups.set(s.level.group, (groups.get(s.level.group) ?? 0) + 1);
-    }
-    const dist = [...groups].map(([g, n]) => `${g} ${n}`).join(" · ");
-    push(`| [${site.name}](${site.url}) | ${list.length} | ${dist} |`);
-  }
-  push("");
+  siteTable(solutions);
 
   // 유형별 개수 (분류 기준 순서, 기준에 없는 폴더는 뒤에)
   const present = new Set(solutions.map((s) => s.category));
@@ -223,40 +240,36 @@ function build() {
   }
   push("");
 
-  // 최근 푼 문제
-  const recent = solutions.filter((s) => s.date).sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, "ko")).slice(0, 10);
-  if (recent.length) {
-    push("## 🕒 최근 푼 문제", "", header(true));
-    for (const s of recent) push(row(s, true));
-    push("");
-  }
+  recentTable("## 🕒 최근 푼 문제", solutions);
 
   // 유형별 전체 목록
   push("## 📚 전체 문제", "");
-  for (const c of categories) {
-    const list = solutions.filter((s) => s.category === c).sort(sortByLevel);
-    push(`<details>`, `<summary><b>${CATEGORY_NAMES[c] ?? c}</b> (${list.length})</summary>`, "", header());
-    for (const s of list) push(row(s));
-    push("", "</details>", "");
-  }
+  for (const c of categories) detailsList(CATEGORY_NAMES[c] ?? c, solutions.filter((s) => s.category === c));
 
-  // SQL (유형은 파일 안의 `유형:` 줄, 기준에 없거나 비어 있으면 뒤에 경고로)
+  // SQL: 위 알고리즘과 같은 구성(요약 · 유형별 문제 수 · 최근 푼 문제 · 전체 문제)
+  // 유형은 파일 안의 `유형:` 줄, 기준에 없거나 비어 있으면 뒤에 경고로
   if (sql.length) {
     const typeOf = (s) => s.sqlType || "(유형 없음)";
     const known = new Set(SQL_CATEGORIES.map(([t]) => t));
     const unknown = [...new Set(sql.map(typeOf))].filter((t) => !known.has(t)).sort();
     push("## 🗃️ SQL", "");
-    push(`총 **${sql.length}** 문제를 풀었습니다. 유형은 각 풀이 파일의 \`유형:\` 줄을 따릅니다.`, "");
-    push("| 유형 | 이럴 때 여기 | 문제 수 |", "| --- | --- | --- |");
-    for (const [t, desc] of SQL_CATEGORIES) push(`| ${t} | ${desc} | ${sql.filter((s) => typeOf(s) === t).length} |`);
-    for (const t of unknown) push(`| ${t} | ${t === "(유형 없음)" ? "⚠️ 파일에 `유형:` 줄이 없음" : "⚠️ 분류 기준에 없는 유형"} | ${sql.filter((s) => typeOf(s) === t).length} |`);
+    push("### 📊 요약", "");
+    push(`총 **${sql.length}** 문제를 풀었습니다.`, "");
+    siteTable(sql);
+
+    push("### 🗂️ 유형별 문제 수", "");
+    push("> 유형은 각 풀이 파일의 `유형:` 줄을 따릅니다.", "");
+    push("| # | 유형 | 이럴 때 여기 | 문제 수 |", "| --- | --- | --- | --- |");
+    SQL_CATEGORIES.forEach(([t, desc], i) => push(`| ${String(i).padStart(2, "0")} | ${t} | ${desc} | ${sql.filter((s) => typeOf(s) === t).length} |`));
+    for (const t of unknown) push(`| - | ${t} | ${t === "(유형 없음)" ? "⚠️ 파일에 `유형:` 줄이 없음" : "⚠️ 분류 기준에 없는 유형"} | ${sql.filter((s) => typeOf(s) === t).length} |`);
     push("");
+
+    recentTable("### 🕒 최근 푼 문제", sql);
+
+    push("### 📚 전체 문제", "");
     for (const t of [...SQL_CATEGORIES.map(([t]) => t), ...unknown]) {
-      const list = sql.filter((s) => typeOf(s) === t).sort(sortByLevel);
-      if (!list.length) continue;
-      push(`<details>`, `<summary><b>${t}</b> (${list.length})</summary>`, "", header());
-      for (const s of list) push(row(s));
-      push("", "</details>", "");
+      const list = sql.filter((s) => typeOf(s) === t);
+      if (list.length) detailsList(t, list);
     }
   }
 

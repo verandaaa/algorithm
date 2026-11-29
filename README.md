@@ -612,16 +612,40 @@
 
 ## 🗃️ SQL
 
-총 **7** 문제를 풀었습니다. 유형은 각 풀이 파일의 `유형:` 줄을 따릅니다.
+### 📊 요약
 
-| 유형 | 이럴 때 여기 | 문제 수 |
+총 **7** 문제를 풀었습니다.
+
+| 사이트 | 문제 수 | 난이도 분포 |
 | --- | --- | --- |
-| SELECT | 조건(WHERE)과 정렬(ORDER BY)로 원하는 행·열을 골라냄 | 1 |
-| SUM, MAX, MIN | 집계 함수로 합계·최댓값·최솟값·개수를 구함 | 2 |
-| GROUP BY | 그룹별로 묶어 집계하고 HAVING으로 거름 | 1 |
-| IS NULL | NULL 판별과 대체(IFNULL, COALESCE)가 핵심 | 1 |
-| JOIN | 여러 테이블을 키로 연결함 (서브쿼리로 연결하는 것 포함) | 1 |
-| String, Date | 문자열 가공이나 날짜 계산·포맷이 핵심 | 1 |
+| [프로그래머스](https://school.programmers.co.kr) | 7 | Lv. 2 4 · Lv. 1 3 |
+
+### 🗂️ 유형별 문제 수
+
+> 유형은 각 풀이 파일의 `유형:` 줄을 따릅니다.
+
+| # | 유형 | 이럴 때 여기 | 문제 수 |
+| --- | --- | --- | --- |
+| 00 | SELECT | 조건(WHERE)과 정렬(ORDER BY)로 원하는 행·열을 골라냄 | 1 |
+| 01 | SUM, MAX, MIN | 집계 함수로 합계·최댓값·최솟값·개수를 구함 | 2 |
+| 02 | GROUP BY | 그룹별로 묶어 집계하고 HAVING으로 거름 | 1 |
+| 03 | IS NULL | NULL 판별과 대체(IFNULL, COALESCE)가 핵심 | 1 |
+| 04 | JOIN | 여러 테이블을 키로 연결함 (서브쿼리로 연결하는 것 포함) | 1 |
+| 05 | String, Date | 문자열 가공이나 날짜 계산·포맷이 핵심 | 1 |
+
+### 🕒 최근 푼 문제
+
+| 문제 | 사이트 | 난이도 | 유형 | 풀이 | 기록 | 날짜 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [이름에 el이 들어가는 동물 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/59047) | 프로그래머스 | Lv. 2 | String, Date | [풀이](sql/PG_LV2_%EC%9D%B4%EB%A6%84%EC%97%90%20el%EC%9D%B4%20%EB%93%A4%EC%96%B4%EA%B0%80%EB%8A%94%20%EB%8F%99%EB%AC%BC%20%EC%B0%BE%EA%B8%B0.md) | ✅ 1 | 2026-11-21 |
+| [조건에 맞는 도서와 저자 리스트 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/144854) | 프로그래머스 | Lv. 2 | JOIN | [풀이](sql/PG_LV2_%EC%A1%B0%EA%B1%B4%EC%97%90%20%EB%A7%9E%EB%8A%94%20%EB%8F%84%EC%84%9C%EC%99%80%20%EC%A0%80%EC%9E%90%20%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EC%B6%9C%EB%A0%A5%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-11-21 |
+| [중복 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/59408) | 프로그래머스 | Lv. 2 | SUM, MAX, MIN | [풀이](sql/PG_LV2_%EC%A4%91%EB%B3%B5%20%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-11-21 |
+| [가장 비싼 상품 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/131697) | 프로그래머스 | Lv. 1 | SUM, MAX, MIN | [풀이](sql/PG_LV1_%EA%B0%80%EC%9E%A5%20%EB%B9%84%EC%8B%BC%20%EC%83%81%ED%92%88%20%EA%B5%AC%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-11-20 |
+| [동명 동물 수 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/59041) | 프로그래머스 | Lv. 2 | GROUP BY | [풀이](sql/PG_LV2_%EB%8F%99%EB%AA%85%20%EB%8F%99%EB%AC%BC%20%EC%88%98%20%EC%B0%BE%EA%B8%B0.md) | ✅ 1 | 2026-11-20 |
+| [이름이 없는 동물의 아이디](https://school.programmers.co.kr/learn/courses/30/lessons/59039) | 프로그래머스 | Lv. 1 | IS NULL | [풀이](sql/PG_LV1_%EC%9D%B4%EB%A6%84%EC%9D%B4%20%EC%97%86%EB%8A%94%20%EB%8F%99%EB%AC%BC%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%94%94.md) | ✅ 1 | 2026-11-20 |
+| [흉부외과 또는 일반외과 의사 목록 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/132203) | 프로그래머스 | Lv. 1 | SELECT | [풀이](sql/PG_LV1_%ED%9D%89%EB%B6%80%EC%99%B8%EA%B3%BC%20%EB%98%90%EB%8A%94%20%EC%9D%BC%EB%B0%98%EC%99%B8%EA%B3%BC%20%EC%9D%98%EC%82%AC%20%EB%AA%A9%EB%A1%9D%20%EC%B6%9C%EB%A0%A5%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-11-20 |
+
+### 📚 전체 문제
 
 <details>
 <summary><b>SELECT</b> (1)</summary>
