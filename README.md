@@ -26,11 +26,11 @@
 
 ## 📊 요약
 
-총 **372** 문제를 풀었습니다. (SQL 7문제는 아래 SQL 섹션에 따로 모았습니다.)
+총 **373** 문제를 풀었습니다. (SQL 7문제는 아래 SQL 섹션에 따로 모았습니다.)
 
 | 사이트 | 문제 수 | 난이도 분포 |
 | --- | --- | --- |
-| [백준](https://www.acmicpc.net) | 282 | Platinum 1 · Gold 197 · Silver 84 |
+| [백준](https://www.acmicpc.net) | 283 | Platinum 1 · Gold 197 · Silver 85 |
 | [프로그래머스](https://school.programmers.co.kr) | 84 | Lv. 3 20 · Lv. 2 33 · Lv. 1 23 · PCCP 8 |
 | [코드트리](https://www.codetree.ai) | 6 | Gold 6 |
 
@@ -49,7 +49,7 @@
 | 06 | [구현](implementation) | 문제 조건을 그대로 코드로 옮김 (파싱, 조건 분기, 날짜 계산) | 57 |
 | 07 | [그래프 탐색](graph_traversal) | BFS/DFS로 정점·격자·상태를 탐색 (가중치 없는 최단 거리 포함) | 21 |
 | 08 | [완전탐색](brute_force) | 가능한 경우를 반복문이나 분할로 전부 직접 확인 | 4 |
-| 09 | [시뮬레이션](simulation) | 규칙에 따라 시간이나 턴을 진행시키며 상태 변화를 따라감 | 35 |
+| 09 | [시뮬레이션](simulation) | 규칙에 따라 시간이나 턴을 진행시키며 상태 변화를 따라감 | 36 |
 | 10 | [이분탐색](binary_search) | 범위나 답(파라메트릭 서치)을 절반씩 줄여서 찾음 | 13 |
 | 11 | [백트래킹](backtracking) | 재귀로 하나씩 고르고 되돌리며 순열·조합·부분집합을 만듦 | 30 |
 | 12 | [분할정복](divide_and_conquer) | 문제를 쪼개 재귀로 풀고 합침 (거듭제곱, 쿼드트리) | 7 |
@@ -65,6 +65,7 @@
 
 | 문제 | 사이트 | 난이도 | 유형 | 풀이 | 기록 | 날짜 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [후보 추천하기](https://acmicpc.net/problem/1713) | 백준 | Silver 1 | 시뮬레이션 | [풀이](simulation/BOJ_S1_%ED%9B%84%EB%B3%B4%20%EC%B6%94%EC%B2%9C%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-12-20 |
 | [배열 돌리기](https://acmicpc.net/problem/17276) | 백준 | Silver 1 | 구현 | [풀이](implementation/BOJ_S1_%EB%B0%B0%EC%97%B4%20%EB%8F%8C%EB%A6%AC%EA%B8%B0.md) | ✅ 1 | 2026-11-29 |
 | [명예의 전당 (1)](https://school.programmers.co.kr/learn/courses/30/lessons/138477) | 프로그래머스 | Lv. 1 | 자료구조 | [풀이](data_structure/PG_LV1_%EB%AA%85%EC%98%88%EC%9D%98%20%EC%A0%84%EB%8B%B9%20(1).md) | ✅ 1 | 2026-11-15 |
 | [크기가 작은 부분 문자열](https://school.programmers.co.kr/learn/courses/30/lessons/147355) | 프로그래머스 | Lv. 1 | 투 포인터 | [풀이](two_pointer/PG_LV1_%ED%81%AC%EA%B8%B0%EA%B0%80%20%EC%9E%91%EC%9D%80%20%EB%B6%80%EB%B6%84%20%EB%AC%B8%EC%9E%90%EC%97%B4.md) | ✅ 1 | 2026-11-08 |
@@ -74,7 +75,6 @@
 | [택배 상자 꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%ED%83%9D%EB%B0%B0%20%EC%83%81%EC%9E%90%20%EA%BA%BC%EB%82%B4%EA%B8%B0.md) | ✅ 1 | 2026-10-11 |
 | [기사단원의 무기](https://school.programmers.co.kr/learn/courses/30/lessons/136798) | 프로그래머스 | Lv. 1 | 수학 | [풀이](math/PG_LV1_%EA%B8%B0%EC%82%AC%EB%8B%A8%EC%9B%90%EC%9D%98%20%EB%AC%B4%EA%B8%B0.md) | ✅ 1 | 2026-10-04 |
 | [옹알이 (2)](https://school.programmers.co.kr/learn/courses/30/lessons/133499) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%EC%98%B9%EC%95%8C%EC%9D%B4%20(2).md) | ✅ 1 | 2026-09-20 |
-| 햄버거 만들기 | 프로그래머스 | Lv. 1 | 자료구조 | [풀이](data_structure/PG_LV1_%ED%96%84%EB%B2%84%EA%B1%B0%20%EB%A7%8C%EB%93%A4%EA%B8%B0.md) | ✅ 1 | 2026-09-12 |
 
 ## 📚 전체 문제
 
@@ -380,7 +380,7 @@
 </details>
 
 <details>
-<summary><b>시뮬레이션</b> (35)</summary>
+<summary><b>시뮬레이션</b> (36)</summary>
 
 | 문제 | 사이트 | 난이도 | 풀이 | 기록 | 날짜 |
 | --- | --- | --- | --- | --- | --- |
@@ -405,6 +405,7 @@
 | [그림](https://www.acmicpc.net/problem/1926) | 백준 | Silver 1 | [풀이](simulation/BOJ_S1_%EA%B7%B8%EB%A6%BC.md) | ✅ 1 | 2025-06-08 |
 | [전쟁-전투](https://www.acmicpc.net/problem/1303) | 백준 | Silver 1 | [풀이](simulation/BOJ_S1_%EC%A0%84%EC%9F%81-%EC%A0%84%ED%88%AC.md) | ✅ 1 | 2025-10-26 |
 | [점프왕쩰리(Large)](https://www.acmicpc.net/problem/16174) | 백준 | Silver 1 | [풀이](simulation/BOJ_S1_%EC%A0%90%ED%94%84%EC%99%95%EC%A9%B0%EB%A6%AC(Large).md) | ✅ 1 | 2025-05-25 |
+| [후보 추천하기](https://acmicpc.net/problem/1713) | 백준 | Silver 1 | [풀이](simulation/BOJ_S1_%ED%9B%84%EB%B3%B4%20%EC%B6%94%EC%B2%9C%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-12-20 |
 | [영상처리](https://www.acmicpc.net/problem/21938) | 백준 | Silver 2 | [풀이](simulation/BOJ_S2_%EC%98%81%EC%83%81%EC%B2%98%EB%A6%AC.md) | ✅ 1 | 2025-12-28 |
 | [포탑부수기](https://www.codetree.ai/training-field/frequent-problems/problems/destroy-the-turret/description?page=3&pageSize=20) | 코드트리 | Gold 1 | [풀이](simulation/CT_G1_%ED%8F%AC%ED%83%91%EB%B6%80%EC%88%98%EA%B8%B0.md) | ✅ 1 | 2023-04-16 |
 | [루돌프의반란](https://www.codetree.ai/training-field/frequent-problems/problems/rudolph-rebellion?&utm_source=clipboard&utm_medium=text) | 코드트리 | Gold 2 | [풀이](simulation/CT_G2_%EB%A3%A8%EB%8F%8C%ED%94%84%EC%9D%98%EB%B0%98%EB%9E%80.md) | ✅ 1 | 2023-12-04 |
