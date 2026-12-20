@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" width="760" height="570">
+<rect width="760" height="570" fill="#FFFFFF"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" font-weight="bold" fill="#222">추천을 하나씩 처리하며 map(사진틀)의 상태를 갱신한다 (n = 3)</text>
+<text x="235" y="84" text-anchor="end" font-family="Consolas, 'D2Coding', monospace" font-size="15" font-weight="normal" fill="#333">arr</text>
+<rect x="250" y="62" width="52" height="36" rx="0" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="276" y="86" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#777">2</text>
+<text x="276" y="114" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">i=0</text>
+<rect x="302" y="62" width="52" height="36" rx="0" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="328" y="86" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#777">1</text>
+<text x="328" y="114" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">i=1</text>
+<rect x="354" y="62" width="52" height="36" rx="0" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="380" y="86" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#777">4</text>
+<text x="380" y="114" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">i=2</text>
+<rect x="406" y="62" width="52" height="36" rx="0" fill="#FDE7D3" stroke="#E8833A" stroke-width="1.5"/>
+<text x="432" y="86" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#222">2</text>
+<text x="432" y="114" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">i=3</text>
+<rect x="458" y="62" width="52" height="36" rx="0" fill="#DCEBFB" stroke="#3B82C4" stroke-width="1.5"/>
+<text x="484" y="86" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#222">3</text>
+<text x="484" y="114" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">i=4</text>
+<text x="130" y="152" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="bold" fill="#333">i = 0~2 : 빈자리에 등록</text>
+<text x="380" y="152" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="bold" fill="#C2621C">i = 3, x = 2 : 이미 있음</text>
+<text x="630" y="152" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="bold" fill="#2C6CA8">i = 4, x = 3 : 교체 후</text>
+<rect x="22" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="55" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">2</text>
+<text x="55" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="55" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 0</text>
+<rect x="97" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="130" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">1</text>
+<text x="130" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="130" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 1</text>
+<rect x="172" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="205" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">4</text>
+<text x="205" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="205" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 2</text>
+<rect x="272" y="168" width="66" height="78" rx="4" fill="#FDE7D3" stroke="#E8833A" stroke-width="1.5"/>
+<text x="305" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#222">2</text>
+<text x="305" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#222">count 2</text>
+<text x="305" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#222">index 0</text>
+<rect x="347" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="380" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">1</text>
+<text x="380" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="380" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 1</text>
+<rect x="422" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="455" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">4</text>
+<text x="455" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="455" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 2</text>
+<rect x="522" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="555" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">2</text>
+<text x="555" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 2</text>
+<text x="555" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 0</text>
+<rect x="597" y="168" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="630" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">4</text>
+<text x="630" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="630" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 2</text>
+<rect x="672" y="168" width="66" height="78" rx="4" fill="#DCEBFB" stroke="#3B82C4" stroke-width="1.5"/>
+<text x="705" y="198" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#222">3</text>
+<text x="705" y="220" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#222">count 1</text>
+<text x="705" y="236" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#222">index 4</text>
+<line x1="243" y1="207" x2="267" y2="207" stroke="#555" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="493" y1="207" x2="517" y2="207" stroke="#555" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="305" y="266" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#C2621C">count++</text>
+<text x="705" y="266" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#2C6CA8">map.set</text>
+<text x="380" y="308" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="bold" fill="#333">i = 4 : map.size === n 이므로 정렬해서 맨 앞을 뺀다</text>
+<text x="262" y="366" text-anchor="end" font-family="Consolas, 'D2Coding', monospace" font-size="15" font-weight="normal" fill="#333">list</text>
+<rect x="272" y="322" width="66" height="78" rx="4" fill="#FBE0E0" stroke="#D64545" stroke-width="1.5"/>
+<text x="305" y="352" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#222">1</text>
+<text x="305" y="374" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#222">count 1</text>
+<text x="305" y="390" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#222">index 1</text>
+<rect x="347" y="322" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="380" y="352" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">4</text>
+<text x="380" y="374" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 1</text>
+<text x="380" y="390" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 2</text>
+<rect x="422" y="322" width="66" height="78" rx="4" fill="#F5F5F5" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="455" y="352" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="22" font-weight="bold" fill="#777">2</text>
+<text x="455" y="374" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">count 2</text>
+<text x="455" y="390" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="12" font-weight="normal" fill="#777">index 0</text>
+<text x="305" y="420" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" font-weight="bold" fill="#D64545">list[0] 삭제</text>
+<text x="500" y="352" text-anchor="start" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="normal" fill="#333">① count가 적은 순</text>
+<text x="500" y="376" text-anchor="start" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="14" font-weight="normal" fill="#333">② 같으면 index가 작은 순</text>
+<rect x="40" y="442" width="680" height="108" rx="6" fill="#F7F7F9" stroke="#DDD"/>
+<text x="58" y="468" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">map.get(x).count++;</text>
+<text x="58" y="491" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">a.value.count - b.value.count || a.value.index - b.value.index</text>
+<text x="58" y="514" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">map.delete(list[0].key);</text>
+<text x="58" y="537" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">map.set(x, { index: i, count: 1 });</text>
+</svg>
