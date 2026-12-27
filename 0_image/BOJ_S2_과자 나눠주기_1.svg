@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540">
+<rect width="760" height="540" fill="#FFFFFF"/>
+<text x="380" y="34" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="18" font-weight="bold" fill="#222">과자 길이 mid를 정해 놓고, n명에게 줄 수 있는지로 범위를 줄인다</text>
+<text x="380" y="62" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="15" font-weight="normal" fill="#333">n = 4,  arr = [3, 7, 8]</text>
+<rect x="40" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="62" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">1</text>
+<rect x="84" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="106" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">2</text>
+<rect x="128" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="150" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">3</text>
+<rect x="216" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="238" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">5</text>
+<rect x="260" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="282" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">6</text>
+<rect x="304" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="326" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">7</text>
+<rect x="348" y="110" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="370" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">8</text>
+<rect x="172" y="110" width="44" height="38" rx="0" fill="#FBE0E0" stroke="#D64545" stroke-width="1.5"/>
+<text x="194" y="135" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#222">4</text>
+<text x="194" y="102" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="bold" fill="#D64545">mid</text>
+<text x="62" y="166" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#777">min</text>
+<text x="370" y="166" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#777">max</text>
+<text x="425" y="124" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="15" font-weight="normal" fill="#333">count = 0 + 1 + 2 = 3</text>
+<text x="425" y="148" text-anchor="start" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" font-weight="bold" fill="#D64545">count &lt; n : 부족 → 더 짧게 (max = 3)</text>
+<rect x="40" y="208" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="62" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">1</text>
+<rect x="128" y="208" width="44" height="38" rx="0" fill="#EDEDED" stroke="#BDBDBD" stroke-width="1.5"/>
+<text x="150" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#666">3</text>
+<rect x="172" y="208" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="194" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">4</text>
+<rect x="216" y="208" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="238" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">5</text>
+<rect x="260" y="208" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="282" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">6</text>
+<rect x="304" y="208" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="326" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">7</text>
+<rect x="348" y="208" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="370" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">8</text>
+<rect x="84" y="208" width="44" height="38" rx="0" fill="#DCEBFB" stroke="#3B82C4" stroke-width="1.5"/>
+<text x="106" y="233" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#222">2</text>
+<text x="106" y="200" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="bold" fill="#2C6CA8">mid</text>
+<text x="62" y="264" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#777">min</text>
+<text x="150" y="264" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#777">max</text>
+<text x="425" y="222" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="15" font-weight="normal" fill="#333">count = 1 + 3 + 4 = 8</text>
+<text x="425" y="246" text-anchor="start" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" font-weight="bold" fill="#2C6CA8">count &gt;= n : 가능 → 더 길게 (answer = 2, min = 3)</text>
+<rect x="40" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="62" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">1</text>
+<rect x="84" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="106" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">2</text>
+<rect x="172" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="194" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">4</text>
+<rect x="216" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="238" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">5</text>
+<rect x="260" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="282" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">6</text>
+<rect x="304" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="326" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">7</text>
+<rect x="348" y="306" width="44" height="38" rx="0" fill="#FFFFFF" stroke="#E6E6E6" stroke-width="1.5"/>
+<text x="370" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#D0D0D0">8</text>
+<rect x="128" y="306" width="44" height="38" rx="0" fill="#DCEBFB" stroke="#3B82C4" stroke-width="1.5"/>
+<text x="150" y="331" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="18" font-weight="bold" fill="#222">3</text>
+<text x="150" y="298" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="bold" fill="#2C6CA8">mid</text>
+<text x="150" y="362" text-anchor="middle" font-family="Consolas, 'D2Coding', monospace" font-size="13" font-weight="normal" fill="#777">min=max</text>
+<text x="425" y="320" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="15" font-weight="normal" fill="#333">count = 1 + 2 + 2 = 5</text>
+<text x="425" y="344" text-anchor="start" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" font-weight="bold" fill="#2C6CA8">count &gt;= n : 가능 → 더 길게 (answer = 3, min = 4)</text>
+<text x="380" y="408" text-anchor="middle" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="15" font-weight="bold" fill="#2C6CA8">min(4) &gt; max(3) 이 되어 끝 → 마지막으로 가능했던 answer = 3</text>
+<rect x="40" y="432" width="680" height="84" rx="6" fill="#F7F7F9" stroke="#DDD"/>
+<text x="58" y="458" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">count += Math.floor(arr[i] / mid);</text>
+<text x="58" y="481" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">if (count &lt; n) max = mid - 1;</text>
+<text x="58" y="504" text-anchor="start" font-family="Consolas, 'D2Coding', monospace" font-size="14" font-weight="normal" fill="#333">else { min = mid + 1; answer = mid; }</text>
+</svg>
