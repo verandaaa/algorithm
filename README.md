@@ -26,11 +26,11 @@
 
 ## 📊 요약
 
-총 **373** 문제를 풀었습니다. (SQL 7문제는 아래 SQL 섹션에 따로 모았습니다.)
+총 **374** 문제를 풀었습니다. (SQL 7문제는 아래 SQL 섹션에 따로 모았습니다.)
 
 | 사이트 | 문제 수 | 난이도 분포 |
 | --- | --- | --- |
-| [백준](https://www.acmicpc.net) | 283 | Platinum 1 · Gold 197 · Silver 85 |
+| [백준](https://www.acmicpc.net) | 284 | Platinum 1 · Gold 197 · Silver 86 |
 | [프로그래머스](https://school.programmers.co.kr) | 84 | Lv. 3 20 · Lv. 2 33 · Lv. 1 23 · PCCP 8 |
 | [코드트리](https://www.codetree.ai) | 6 | Gold 6 |
 
@@ -50,7 +50,7 @@
 | 07 | [그래프 탐색](graph_traversal) | BFS/DFS로 정점·격자·상태를 탐색 (가중치 없는 최단 거리 포함) | 21 |
 | 08 | [완전탐색](brute_force) | 가능한 경우를 반복문이나 분할로 전부 직접 확인 | 4 |
 | 09 | [시뮬레이션](simulation) | 규칙에 따라 시간이나 턴을 진행시키며 상태 변화를 따라감 | 36 |
-| 10 | [이분탐색](binary_search) | 범위나 답(파라메트릭 서치)을 절반씩 줄여서 찾음 | 13 |
+| 10 | [이분탐색](binary_search) | 범위나 답(파라메트릭 서치)을 절반씩 줄여서 찾음 | 14 |
 | 11 | [백트래킹](backtracking) | 재귀로 하나씩 고르고 되돌리며 순열·조합·부분집합을 만듦 | 30 |
 | 12 | [분할정복](divide_and_conquer) | 문제를 쪼개 재귀로 풀고 합침 (거듭제곱, 쿼드트리) | 7 |
 | 13 | [누적합](prefix_sum) | 미리 계산한 누적합으로 구간 합을 빠르게 구함 (2차원 포함) | 16 |
@@ -65,6 +65,7 @@
 
 | 문제 | 사이트 | 난이도 | 유형 | 풀이 | 기록 | 날짜 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [과자 나눠주기](https://acmicpc.net/problem/16401) | 백준 | Silver 2 | 이분탐색 | [풀이](binary_search/BOJ_S2_%EA%B3%BC%EC%9E%90%20%EB%82%98%EB%88%A0%EC%A3%BC%EA%B8%B0.md) | ✅ 1 | 2026-12-27 |
 | [후보 추천하기](https://acmicpc.net/problem/1713) | 백준 | Silver 1 | 시뮬레이션 | [풀이](simulation/BOJ_S1_%ED%9B%84%EB%B3%B4%20%EC%B6%94%EC%B2%9C%ED%95%98%EA%B8%B0.md) | ✅ 1 | 2026-12-20 |
 | [배열 돌리기](https://acmicpc.net/problem/17276) | 백준 | Silver 1 | 구현 | [풀이](implementation/BOJ_S1_%EB%B0%B0%EC%97%B4%20%EB%8F%8C%EB%A6%AC%EA%B8%B0.md) | ✅ 1 | 2026-11-29 |
 | [명예의 전당 (1)](https://school.programmers.co.kr/learn/courses/30/lessons/138477) | 프로그래머스 | Lv. 1 | 자료구조 | [풀이](data_structure/PG_LV1_%EB%AA%85%EC%98%88%EC%9D%98%20%EC%A0%84%EB%8B%B9%20(1).md) | ✅ 1 | 2026-11-15 |
@@ -74,7 +75,6 @@
 | [동영상 재생기](https://school.programmers.co.kr/learn/courses/30/lessons/340213) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%EB%8F%99%EC%98%81%EC%83%81%20%EC%9E%AC%EC%83%9D%EA%B8%B0.md) | ✅ 1 | 2026-10-18 |
 | [택배 상자 꺼내기](https://school.programmers.co.kr/learn/courses/30/lessons/389478) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%ED%83%9D%EB%B0%B0%20%EC%83%81%EC%9E%90%20%EA%BA%BC%EB%82%B4%EA%B8%B0.md) | ✅ 1 | 2026-10-11 |
 | [기사단원의 무기](https://school.programmers.co.kr/learn/courses/30/lessons/136798) | 프로그래머스 | Lv. 1 | 수학 | [풀이](math/PG_LV1_%EA%B8%B0%EC%82%AC%EB%8B%A8%EC%9B%90%EC%9D%98%20%EB%AC%B4%EA%B8%B0.md) | ✅ 1 | 2026-10-04 |
-| [옹알이 (2)](https://school.programmers.co.kr/learn/courses/30/lessons/133499) | 프로그래머스 | Lv. 1 | 구현 | [풀이](implementation/PG_LV1_%EC%98%B9%EC%95%8C%EC%9D%B4%20(2).md) | ✅ 1 | 2026-09-20 |
 
 ## 📚 전체 문제
 
@@ -424,7 +424,7 @@
 </details>
 
 <details>
-<summary><b>이분탐색</b> (13)</summary>
+<summary><b>이분탐색</b> (14)</summary>
 
 | 문제 | 사이트 | 난이도 | 풀이 | 기록 | 날짜 |
 | --- | --- | --- | --- | --- | --- |
@@ -439,6 +439,7 @@
 | [케이크자르기](https://www.acmicpc.net/problem/17179) | 백준 | Gold 5 | [풀이](binary_search/BOJ_G5_%EC%BC%80%EC%9D%B4%ED%81%AC%EC%9E%90%EB%A5%B4%EA%B8%B0.md) | ✅ 1 | 2023-10-12 |
 | [뒤풀이](https://www.acmicpc.net/problem/14575) | 백준 | Silver 1 | [풀이](binary_search/BOJ_S1_%EB%92%A4%ED%92%80%EC%9D%B4.md) | ✅ 1 | 2025-05-04 |
 | [용돈관리](https://www.acmicpc.net/problem/6236) | 백준 | Silver 1 | [풀이](binary_search/BOJ_S1_%EC%9A%A9%EB%8F%88%EA%B4%80%EB%A6%AC.md) | ✅ 1 | 2025-07-26 |
+| [과자 나눠주기](https://acmicpc.net/problem/16401) | 백준 | Silver 2 | [풀이](binary_search/BOJ_S2_%EA%B3%BC%EC%9E%90%20%EB%82%98%EB%88%A0%EC%A3%BC%EA%B8%B0.md) | ✅ 1 | 2026-12-27 |
 | [선분위의점](https://www.acmicpc.net/problem/11663) | 백준 | Silver 3 | [풀이](binary_search/BOJ_S3_%EC%84%A0%EB%B6%84%EC%9C%84%EC%9D%98%EC%A0%90.md) | ✅ 1 | 2025-11-30 |
 | [이상한술집](https://www.acmicpc.net/problem/13702) | 백준 | Silver 3 | [풀이](binary_search/BOJ_S3_%EC%9D%B4%EC%83%81%ED%95%9C%EC%88%A0%EC%A7%91.md) | ✅ 1 | 2023-07-09 |
 
